@@ -1,106 +1,94 @@
-# Hi, I'm Humania Waseem 👋
+# Hi, I'm Humania Waseem
 
-### Aspiring AI Engineer | Generative AI & Agentic AI | Data Analyst | Web Developer
+### Aspiring AI Engineer | Generative AI | Agentic AI | Data Analyst | Web Developer
 
-🎓 Pursuing Software Engineering  
-🤖 Exploring Generative AI, Agentic AI & AI-powered applications  
-📊 Interested in Data Analytics and Data-driven solutions  
-🌐 Building modern and user-focused web applications  
-🚀 Passionate about learning, building, and turning ideas into practical solutions
+**Pursuing Software Engineering**
+
+I’m passionate about building practical solutions with **Artificial Intelligence, Generative AI, Agentic AI, Data Analytics, and Web Development**.
+
+I enjoy learning new technologies, developing real-world projects, and turning ideas into useful digital solutions.
 
 ---
 
 ## About Me
 
-I'm a Software Engineering student with a growing focus on Artificial Intelligence, Generative AI, Agentic AI, Data Analytics, and Web Development.
-
-I enjoy building practical projects that combine technology, problem-solving, and user-focused design. I'm continuously improving my skills by working on real-world projects and exploring emerging AI technologies.
-
----
-
-## Skills & Technologies
-
-### AI & Data
-
-- Generative AI
-- Agentic AI
-- AI Prompt Engineering
-- Python
-- Data Analysis
-- Data Visualization
-
-### Web Development
-
-- HTML
-- CSS
-- JavaScript
-- React
-- WordPress
-- Streamlit
-
-### Tools & Technologies
-
-- Git & GitHub
-- VS Code
-- Jupyter Notebook
-- Google Colab
-- Supabase
+- Currently pursuing Software Engineering
+- Exploring Generative AI and Agentic AI
+- Interested in AI-powered application development
+- Developing skills in Data Analytics and Data Visualization
+- Building responsive and user-focused web applications
+- Learning through hands-on projects and real-world problem solving
+- Interested in collaborating on innovative technology projects
 
 ---
 
-## Projects
+## Technical Skills
+
+**Artificial Intelligence & Data**
+
+`Generative AI` `Agentic AI` `Prompt Engineering` `Python` `Data Analysis` `Data Visualization`
+
+**Web Development**
+
+`HTML` `CSS` `JavaScript` `React` `WordPress` `Streamlit`
+
+**Tools & Platforms**
+
+`Git` `GitHub` `VS Code` `Jupyter Notebook` `Google Colab` `Supabase`
+
+---
+
+## Featured Projects
 
 ### MedLens AI
+**AI-Powered Medical Lab Report Understanding System**
 
-AI-Powered Medical Lab Report Understanding System
+A multi-agent AI application designed to help users understand laboratory reports through simple and accessible explanations.
 
-A multi-agent AI application designed to help users understand laboratory reports in simple and accessible language.
-
-Technologies: Python, Streamlit, Generative AI, AI Agents, Supabase
+**Tech Stack:** Python · Streamlit · Generative AI · AI Agents · Supabase
 
 ---
 
 ### JobShield AI
+**AI-Powered Job & Career Support Application**
 
-AI-Powered Job & Career Support Application
+An AI-based application focused on providing intelligent assistance for job and career-related tasks.
 
-An AI-based project focused on helping users with job-related tasks and career assistance.
-
-Technologies: Python, Streamlit, Groq AI
+**Tech Stack:** Python · Streamlit · Groq AI
 
 ---
 
 ### VaultPass
+**Secure File Sharing & Controlled Access System**
 
-Secure File Sharing & Controlled Access System
+**Status: In Progress**
 
-Currently in progress.
+A MERN-based secure file-sharing system designed to provide controlled access and secure transfer of files between users.
 
-A secure cloud-based file-sharing system designed with controlled access and secure file transfer in mind.
-
-Technologies: MERN Stack, MongoDB, Express.js, React, Node.js
+**Tech Stack:** MongoDB · Express.js · React · Node.js
 
 ---
 
-## Currently Learning
+## Currently Exploring
 
-- Advanced Generative AI
-- Agentic AI & AI Agents
-- Retrieval-Augmented Generation (RAG)
-- Data Analytics
-- AI Application Development
-- Modern Web Development
+| Area | Focus |
+|---|---|
+| Generative AI | LLMs, Prompt Engineering, AI Applications |
+| Agentic AI | AI Agents, Multi-Agent Systems |
+| RAG | Retrieval-Augmented Generation |
+| Data Analytics | Python, Analysis & Visualization |
+| Web Development | Modern & Interactive Web Applications |
 
 ---
 
 ## Career Interests
 
-AI Engineering | Generative AI | Agentic AI | Data Analytics | Web Development | Software Engineering
+**AI Engineering · Generative AI · Agentic AI · Data Analytics · Web Development · Software Engineering**
 
 ---
 
 ## Let's Connect
 
-I'm always interested in learning, collaborating, and working on meaningful technology projects.
+I’m always open to learning, collaborating, and working on meaningful technology projects.
 
-Feel free to explore my repositories and connect with me.
+**Explore my repositories and feel free to connect.**
