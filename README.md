@@ -128,25 +128,6 @@ A MERN-based secure file-sharing system designed to provide controlled access an
 
 ---
 
-## GitHub Activity
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=Humania-Waseem&show_icons=true&hide_border=true&count_private=true&rank_icon=github" height="165"/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Humania-Waseem&layout=compact&hide_border=true" height="165"/>
-
-</div>
-
-<br>
-
-<div align="center">
-
-<img src="https://streak-stats.demolab.com?user=Humania-Waseem&hide_border=true" />
-
-</div>
-
----
 
 ## Career Interests
 
